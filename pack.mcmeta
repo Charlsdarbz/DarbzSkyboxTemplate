@@ -1,0 +1,61 @@
+{
+  "pack": {
+    "pack_format": 46,
+    "supported_formats": {
+      "min_inclusive": 44,
+      "max_inclusive": 104
+    },
+    "min_format": 44,
+    "max_format": 104,
+    "description": "Skybox Shader Template Resource pack"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "1_21_4",
+        "formats": {
+          "min_inclusive": 44,
+          "max_inclusive": 46
+        },
+        "min_format": 44,
+        "max_format": 46
+      },
+      {
+        "directory": "1_21_11",
+        "formats": {
+          "min_inclusive": 47,
+          "max_inclusive": 75
+        },
+        "min_format": 47,
+        "max_format": 75
+      },
+      {
+        "directory": "26_1",
+        "formats": {
+          "min_inclusive": 76,
+          "max_inclusive": 84
+        },
+        "min_format": 76,
+        "max_format": 84
+      },
+      {
+        "directory": "26_2",
+        "formats": {
+          "min_inclusive": 85,
+          "max_inclusive": 88
+        },
+        "min_format": 85,
+        "max_format": 88
+      },
+      {
+        "directory": "26_3",
+        "formats": {
+          "min_inclusive": 89,
+          "max_inclusive": 104
+        },
+        "min_format": 89,
+        "max_format": 104
+      }
+    ]
+  }
+}
