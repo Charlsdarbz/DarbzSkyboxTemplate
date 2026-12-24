@@ -5,7 +5,7 @@ to see a sphere in game spawn a inverted item display at 0, 115, 0 and set the i
 you could also make the item display ride players or use [SkyboxEngine](https://modrinth.com/plugin/skyboxengine) to display the shaders
 
 to see my example code look at 
-[The Files](https://github.com/Charlsdarbz/DarbzSkyboxTemplate/tree/main/assets/minecraft/shaders/include/skyboxes/darbz/sphere)
+[These Files](https://github.com/Charlsdarbz/DarbzSkyboxTemplate/tree/main/assets/minecraft/shaders/include/skyboxes/darbz/sphere)
 
 # Moddified version of Dragoncraft000's SkyboxTemplate
 [SkyboxTemplate](https://github.com/Dragoncraft000/SkyboxTemplate/)
