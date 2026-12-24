@@ -1,3 +1,8 @@
+A Modified version of SkyboxTemplate adds a example for spheres and also updates it to 26.3
+
+to see a sphere in game spawn a inverted item display at 0, 115, 0 and set the item model of the item on the item display to "skyboxengine:model_shader_1"
+
+
 # SkyboxTemplate: Example Skybox Code 
 This repository contains a resource pack with multiple Skybox Shader examples to help you get started.  
 
